@@ -3,3 +3,10 @@
 *.json
 *.js.bak
 parse_questions.js
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
