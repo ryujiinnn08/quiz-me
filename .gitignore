@@ -1,0 +1,5 @@
+*.txt
+*.py
+*.json
+*.js.bak
+parse_questions.js
